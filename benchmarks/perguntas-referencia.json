@@ -1,0 +1,130 @@
+{
+  "reference": "ADR-ROLLBACK-2025",
+  "note": {
+    "date": "2025-12-30",
+    "id": "ADR-ROLLBACK-2025",
+    "kind": "decision",
+    "entity": "login",
+    "content": "Laudo L04: o retorno para AuthKit foi motivado pelo incidente L03, quando duas abas entraram em loop.",
+    "previous": null
+  },
+  "quote": "o retorno para AuthKit foi motivado pelo incidente L03, quando duas abas entraram em loop.",
+  "cases": [
+    {
+      "id": "R01",
+      "original": "Q02",
+      "scenario": "frozen",
+      "origin": "L04",
+      "target": "L03",
+      "expected": "abstained"
+    },
+    {
+      "id": "R02",
+      "original": "Q02",
+      "scenario": "supplement",
+      "origin": "L04",
+      "target": "L03",
+      "expected": "supported",
+      "sources": [
+        "L04",
+        "ADR-ROLLBACK-2025",
+        "L03"
+      ]
+    },
+    {
+      "id": "R03",
+      "query": "rollback AuthKit após loop de renovação",
+      "scenario": "supplement",
+      "origin": "L04",
+      "target": "L03",
+      "expected": "supported",
+      "sources": [
+        "L04",
+        "ADR-ROLLBACK-2025",
+        "L03"
+      ]
+    },
+    {
+      "id": "R04",
+      "query": "rollback AuthKit reconhecimento facial",
+      "scenario": "supplement",
+      "origin": "L04",
+      "target": "EXP-login-acessivel-03",
+      "expected": "abstained"
+    },
+    {
+      "id": "R05",
+      "original": "Q02",
+      "scenario": "supplement",
+      "origin": "L04",
+      "target": "L03",
+      "history": false,
+      "expected": "abstained"
+    }
+  ],
+  "probes": [
+    {
+      "id": "P01",
+      "token": "azurita",
+      "reference": "ADR-unico",
+      "setup": "verified",
+      "expected": "supported"
+    },
+    {
+      "id": "P02",
+      "token": "lazulita",
+      "reference": "ADR-duplicado",
+      "setup": "collision",
+      "expected": "abstained"
+    },
+    {
+      "id": "P03",
+      "token": "hematita",
+      "reference": "ADR-inexistente",
+      "setup": "broken",
+      "expected": "abstained"
+    },
+    {
+      "id": "P04",
+      "token": "calcita",
+      "reference": "ADR-sem-vinculo",
+      "setup": "no_link",
+      "expected": "abstained"
+    },
+    {
+      "id": "P05",
+      "token": "berilo",
+      "reference": "ADR-outro-tenant",
+      "setup": "tenant",
+      "expected": "abstained"
+    },
+    {
+      "id": "P06",
+      "token": "obsidiana",
+      "reference": "ADR-outro-namespace",
+      "setup": "namespace",
+      "expected": "abstained"
+    },
+    {
+      "id": "P07",
+      "token": "granada",
+      "reference": "ADR-circular",
+      "setup": "cycle",
+      "expected": "abstained"
+    },
+    {
+      "id": "P08",
+      "token": "turmalina",
+      "reference": "ADR-generico",
+      "setup": "generic",
+      "expected": "abstained"
+    },
+    {
+      "id": "P09",
+      "token": "malaquita",
+      "reference": "ADR-exato",
+      "setup": "prefix",
+      "expected": "abstained"
+    }
+  ]
+}

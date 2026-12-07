@@ -1,0 +1,8 @@
+{"vetor_persistido_incompativel": "ignorado", "dimensao_injetada": 2}
+{"fallback": "MEMORY_TEST_DISABLED_URL", "status": "lexical_fallback_disabled", "transports": ["HTTP", "MCP"]}
+{"fallback": "MEMORY_TEST_UNAVAILABLE_URL", "status": "lexical_fallback_unavailable", "transports": ["HTTP", "MCP"]}
+{"vetor_persistido_incompativel": "ignorado", "dimensao_injetada": 2}
+{"fallback": "MEMORY_TEST_DIMENSION_URL", "status": "lexical_fallback_unavailable", "transports": ["HTTP", "MCP"]}
+{"vetor_persistido_incompativel": "ignorado", "dimensao_injetada": 2}
+Corpus: 23 originais + 288 novos em 48 pares mês/módulo
+{"isolamento_por_candidato_semantico": ["tenant", "namespace"]}

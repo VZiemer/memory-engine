@@ -1,0 +1,16 @@
+[
+ {"id":"M01","query":"cancelamento venda","history":false,"sources":["V05"]},
+ {"id":"M02","query":"Qual prazo para cancelar uma venda confirmada?","history":false,"sources":["V05"]},
+ {"id":"M03","query":"Em quanto tempo posso desfazer uma compra já aprovada?","history":false,"sources":["V05"]},
+ {"id":"M04","query":"duplicação CPF","history":false,"sources":["C04"]},
+ {"id":"M05","query":"SessionBee","history":false,"sources":["L05"]},
+ {"id":"M06","query":"AuthKit","history":true,"sources":["L01","L04"]},
+ {"id":"M07","query":"EXP-clientes-mescla-05","history":false,"sources":["EXP-clientes-mescla-05"]},
+ {"id":"M08","query":"ValidaBox validação SKU produtos","history":false,"sources":["P05"]},
+ {"id":"M09","query":"Por que voltamos à biblioteca anterior quando duas abas entravam em loop?","history":true,"sources":["L03","L04"]},
+ {"id":"M10","query":"cancelamento venda confirmada por reconhecimento facial","history":false,"sources":[]},
+ {"id":"M11","query":"Qual algoritmo de reconhecimento facial o login adotou?","history":false,"sources":[]},
+ {"id":"M12","query":"rollback biblioteca de sessão por SAML","history":true,"sources":[]},
+ {"id":"M13","query":"EXP-clientes-mescla-05A","history":false,"sources":[]},
+ {"id":"M14","query":"CSS ScrollSnap autenticação","history":false,"sources":[]}
+]

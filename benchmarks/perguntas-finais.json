@@ -1,0 +1,8 @@
+[
+ {"id":"F01","query":"Qual prazo para desfazer uma venda depois que ela foi confirmada?","history":false,"sources":["V05"]},
+ {"id":"F02","query":"Qual prazo para desfazer uma venda confirmada por reconhecimento facial?","history":false,"sources":[]},
+ {"id":"F03","query":"Como manter o retrato fiscal ao juntar registros de clientes?","history":false,"sources":["EXP-clientes-mescla-05"]},
+ {"id":"F04","query":"Como juntar registros de clientes e reemitir a nota fiscal com assinatura biométrica?","history":false,"sources":[]},
+ {"id":"F05","query":"Renovação simultânea em duas abas: qual falha levou a voltar para AuthKit?","history":true,"sources":["L03","L04"]},
+ {"id":"F06","query":"Qual falha na renovação da sessão em duas abas levou a trocar para SAML?","history":true,"sources":[]}
+]

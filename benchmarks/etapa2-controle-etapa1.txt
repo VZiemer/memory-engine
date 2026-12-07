@@ -1,0 +1,12 @@
+Corpus: 23 originais + 288 novos em 48 pares mês/módulo
+Estado/histórico/isolamento: OK (311 eventos, 56 entidades)
+{"id": "E03", "cenario": "frozen", "esperado": "abstained", "candidatos": 1, "top3": ["L04"], "evidencia": {"mode": "causal", "status": "abstained", "reason": "explicit_scope_required"}, "fontes_apoiadas": [], "pistas": [], "historico": true}
+{"id": "E04", "cenario": "frozen", "esperado": "supported", "candidatos": 2, "top3": ["L05", "L03"], "evidencia": {"mode": "current", "status": "supported", "field": "memories", "index": 0}, "fontes_apoiadas": ["L05"], "pistas": [], "historico": true}
+{"id": "E05", "cenario": "frozen", "esperado": "abstained", "candidatos": 1, "top3": ["L04"], "evidencia": {"mode": "current", "status": "abstained", "reason": "no_support_in_context"}, "fontes_apoiadas": [], "pistas": [], "historico": true}
+Corpus: 23 originais + 288 novos em 48 pares mês/módulo
+Estado/histórico/isolamento: OK (312 eventos, 56 entidades)
+{"id": "E01", "cenario": "supplement", "esperado": "supported", "candidatos": 3, "top3": ["SUP-ADR-01", "L04", "L03"], "evidencia": {"mode": "causal", "status": "supported", "field": "confirmed_relations", "index": 0}, "fontes_apoiadas": ["L03", "SUP-ADR-01"], "pistas": [], "historico": true}
+{"id": "E02", "cenario": "supplement", "esperado": "abstained", "candidatos": 1, "top3": ["EXP-login-acessivel-03"], "evidencia": {"mode": "causal", "status": "abstained", "reason": "no_support_in_context"}, "fontes_apoiadas": [], "pistas": [], "historico": true}
+{"id": "E06", "cenario": "supplement", "esperado": "supported", "candidatos": 1, "top3": ["SUP-ADR-01"], "evidencia": {"mode": "causal", "status": "supported", "field": "confirmed_relations", "index": 0}, "fontes_apoiadas": ["L03", "SUP-ADR-01"], "pistas": [], "historico": true}
+{"id": "E07", "cenario": "supplement", "esperado": "abstained", "candidatos": 0, "top3": [], "evidencia": {"mode": "causal", "status": "abstained", "reason": "explicit_scope_required"}, "fontes_apoiadas": [], "pistas": [], "historico": true}
+{"totais": {"positivos_contrato": 3, "negativos_contrato": 4, "top3_completo_em_positivos": 2, "contexto_completo_em_positivos": 3, "negativos_proximos_com_recuperacao": 2, "negativos_proximos": 3, "apoio_indevido": 0, "causa_sem_fonte": 0, "abstencao_indevida": 0, "apoio_completo": 3, "pistas": 0, "obsoletos_no_ranking": 4}}

@@ -1,0 +1,10 @@
+[
+ {"id":"H01","query":"Qual regra aplica cobrança de CPF a quem compra no balcão para receber nota?","history":false,"sources":["C02"]},
+ {"id":"H02","query":"Como impedir que repetição de aviso PIX gere outra compra?","history":false,"sources":["V04"]},
+ {"id":"H03","query":"Que incidente de loop em duas abas motivou o rollback para AuthKit?","history":true,"sources":["L03","L04"]},
+ {"id":"H04","query":"Qual é a retenção do arquivo de dados do cliente após exportação?","history":false,"sources":["EXP-clientes-exportacao-02"]},
+ {"id":"H05","query":"Qual limite de parcelamento para pagamento PIX recorrente?","history":false,"sources":[]},
+ {"id":"H06","query":"Qual biblioteca de validação de SKU habilitou assinatura biométrica?","history":false,"sources":[]},
+ {"id":"H07","query":"Como calcular disponibilidade de kit quando falta um componente?","history":false,"sources":["EXP-produtos-kit-05"]},
+ {"id":"H08","query":"Que decisão permite cancelar venda confirmada sem autorização biométrica?","history":false,"sources":[]}
+]

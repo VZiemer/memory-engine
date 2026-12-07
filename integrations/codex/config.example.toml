@@ -1,0 +1,5 @@
+# Merge into your existing Codex config; do not overwrite it.
+[mcp_servers.memory_engine]
+command = "docker"
+args = ["compose", "--project-directory", "C:/absolute/path/memory-engine", "exec", "-T", "-e", "MEMORY_API_URL=http://127.0.0.1:8000", "-e", "MEMORY_NAMESPACE=scheduler", "-e", "MEMORY_API_KEY", "api", "python", "-m", "memory_engine.interfaces.mcp_server"]
+# Set MEMORY_API_KEY in the environment that launches Codex.

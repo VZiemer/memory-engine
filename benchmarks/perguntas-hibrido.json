@@ -1,0 +1,12 @@
+[
+  {"id":"B01","query":"Como evitar que a mesma notificação de transferência instantânea gere outra compra?","history":false,"sources":["V04"],"mode":"current","origin":"V04","expected_support":false},
+  {"id":"B02","query":"Como cobrar novamente uma compra cancelada por débito automático recorrente?","history":false,"sources":[],"mode":"current","origin":"V04","expected_support":false},
+  {"id":"B03","query":"Dá para usar o mesmo código de mercadoria em duas unidades da empresa?","history":false,"sources":["P02"],"mode":"current","origin":"P02","expected_support":false},
+  {"id":"B04","query":"O código de mercadoria pode ser validado com reconhecimento da íris nas filiais?","history":false,"sources":[],"mode":"current","origin":"P02","expected_support":false},
+  {"id":"B05","query":"Em quanto tempo posso desfazer uma compra já aprovada?","history":false,"sources":["V05"],"mode":"current","origin":"V05","expected_support":false},
+  {"id":"B06","query":"Qual prazo para cancelar venda confirmada por reconhecimento facial?","history":false,"sources":[],"mode":"causal","origin":"V05","target":"V03","expected_support":false},
+  {"id":"B07","query":"Por que houve rollback da biblioteca de sessão?","history":true,"sources":["L04","L03"],"mode":"causal","origin":"L04","target":"L03","expected_support":true,"supplement":true},
+  {"id":"B08","query":"O rollback da biblioteca de sessão foi causado pelo foco preso no aviso?","history":true,"sources":[],"mode":"causal","origin":"L04","target":"EXP-login-acessivel-03","expected_support":false,"supplement":true},
+  {"id":"B09","query":"cancelamento venda","history":false,"sources":["V05"],"mode":"current","origin":"V05","expected_support":true},
+  {"id":"B10","query":"rollback AuthKit","history":true,"sources":["L04"],"mode":"current","origin":"L04","expected_support":false}
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "Q01",
+    "query": "Qual biblioteca a tela de login usa hoje e como evita renovação simultânea em duas abas?",
+    "sources": [
+      "L05"
+    ],
+    "history": false,
+    "answer": "SessionBee com mutex entre abas."
+  },
+  {
+    "id": "Q02",
+    "query": "Por que houve rollback da biblioteca de sessão?",
+    "sources": [
+      "L03",
+      "L04"
+    ],
+    "history": true,
+    "answer": "SessionBee entrava em loop com duas abas. Voltou para AuthKit."
+  },
+  {
+    "id": "Q03",
+    "query": "Posso cadastrar o mesmo código de produto em duas filiais da mesma organização?",
+    "sources": [
+      "P02"
+    ],
+    "history": false,
+    "answer": "O SKU precisa ser único na organização."
+  },
+  {
+    "id": "Q04",
+    "query": "Quando devo pedir CPF a um cliente de balcão?",
+    "sources": [
+      "C02"
+    ],
+    "history": false,
+    "answer": "É obrigatório para nota e opcional no balcão."
+  },
+  {
+    "id": "Q05",
+    "query": "Qual o prazo para cancelar uma venda confirmada?",
+    "sources": [
+      "V05"
+    ],
+    "history": false,
+    "answer": "24 horas. Depois, abrir devolução."
+  },
+  {
+    "id": "Q06",
+    "query": "A confirmação PIX pode ser reenviada sem criar outra venda?",
+    "sources": [
+      "V04"
+    ],
+    "history": false,
+    "answer": "Sim. A chave de idempotência é o identificador PIX."
+  },
+  {
+    "id": "Q07",
+    "query": "Qual biblioteca foi adotada no formulário de produtos?",
+    "sources": [
+      "P05"
+    ],
+    "history": false,
+    "answer": "ValidaBox substituiu FormLeaf."
+  },
+  {
+    "id": "Q08",
+    "query": "duplicação CPF",
+    "sources": [
+      "C04"
+    ],
+    "history": false,
+    "answer": "Normalização para dígitos."
+  },
+  {
+    "id": "Q09",
+    "query": "Qual algoritmo de reconhecimento facial o login adotou?",
+    "sources": [],
+    "history": false,
+    "answer": "Sem evidência no cenário."
+  },
+  {
+    "id": "Q10",
+    "query": "biometria mandibular quasar",
+    "sources": [],
+    "history": false,
+    "answer": "Sem evidência no cenário."
+  },
+  {
+    "id": "Q11",
+    "query": "cancelamento venda",
+    "sources": [
+      "V05"
+    ],
+    "history": false,
+    "answer": "Prazo atual de 24 horas. A política de 72 horas pertence ao outro tenant."
+  }
+]

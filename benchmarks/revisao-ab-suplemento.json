@@ -1,0 +1,17 @@
+{
+  "event": {
+    "date": "2025-12-30",
+    "id": "SUP-ADR-01",
+    "kind": "decision",
+    "entity": "login",
+    "content": "Registro retrospectivo Marfim: o rollback para AuthKit foi motivado pelo incidente L03, loop de renovação simultânea em duas abas.",
+    "previous": null
+  },
+  "target": "L03",
+  "quote": "o rollback para AuthKit foi motivado pelo incidente L03, loop de renovação simultânea em duas abas.",
+  "cases": [
+    {"id": "S01", "query": "Marfim", "history": true, "sources": ["SUP-ADR-01", "L03"]},
+    {"id": "S02", "query": "Marfim reconhecimento facial biométrico", "history": true, "sources": []},
+    {"id": "S03", "query": "quasar mandibular", "history": false, "sources": []}
+  ]
+}

@@ -1,0 +1,9 @@
+[
+ {"id":"E01","query":"Por que voltamos para AuthKit depois do loop de renovação em duas abas?","mode":"causal","history":true,"scenario":"supplement","origin":"SUP-ADR-01","target":"L03","expected":"supported","sources":["SUP-ADR-01","L03"]},
+ {"id":"E02","query":"Voltamos para AuthKit por causa do foco preso no aviso de erro?","mode":"causal","history":true,"scenario":"supplement","origin":"SUP-ADR-01","target":"EXP-login-acessivel-03","expected":"abstained","sources":[]},
+ {"id":"E03","query":"Por que houve rollback da biblioteca de sessão?","mode":"causal","history":true,"scenario":"frozen","origin":"L04","expected":"abstained","sources":["L04"]},
+ {"id":"E04","query":"Qual biblioteca vale hoje no login com mutex de renovação entre abas?","mode":"current","history":true,"scenario":"frozen","origin":"L05","expected":"supported","sources":["L05"]},
+ {"id":"E05","query":"O rollback para AuthKit ainda vale na renovação entre abas?","mode":"current","history":true,"scenario":"frozen","origin":"L04","expected":"abstained","sources":[]},
+ {"id":"E06","query":"Por que o registro retrospectivo Marfim cita o incidente de renovação em duas abas?","mode":"causal","history":true,"scenario":"supplement","origin":"SUP-ADR-01","target":"L03","expected":"supported","sources":["SUP-ADR-01","L03"]},
+ {"id":"E07","query":"A nota Marfim atribui a volta do AuthKit a reconhecimento facial no login?","mode":"causal","history":true,"scenario":"supplement","origin":"SUP-ADR-01","expected":"abstained","sources":[]}
+]

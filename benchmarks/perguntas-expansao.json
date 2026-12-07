@@ -1,0 +1,8 @@
+[
+  {"id":"Q12","query":"fotografia fiscal","sources":["EXP-clientes-mescla-05"],"history":false,"answer":"Fixar a fotografia fiscal na venda quando cadastros são mesclados."},
+  {"id":"Q13","query":"O que foi feito para que a troca de operador não reaproveite a aprovação de desconto?","sources":["EXP-login-quiosque-05"],"history":false,"answer":"Invalidar a aprovação ao trocar de operador e vinculá-la à sessão."},
+  {"id":"Q14","query":"foco preso","sources":["EXP-login-acessivel-03"],"history":true,"answer":"TabPonte deixou o foco preso no aviso, levando ao rollback para FocusRama."},
+  {"id":"Q15","query":"compensar reserva voucher","sources":["EXP-vendas-voucher-05"],"history":false,"answer":"Liberar a reserva do voucher se a venda falhar."},
+  {"id":"Q16","query":"menor quantidade kits","sources":["EXP-produtos-kit-05"],"history":false,"answer":"O estoque vendável é limitado pelo componente que rende menos kits."},
+  {"id":"Q17","query":"biometria da íris no pagamento","sources":[],"history":false,"answer":"O cenário não contém suporte a pagamento por íris."}
+]

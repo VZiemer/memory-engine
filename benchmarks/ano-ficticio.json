@@ -1,0 +1,186 @@
+[
+  {
+    "date": "2025-01-08",
+    "id": "L01",
+    "entity": "login",
+    "kind": "decision",
+    "previous": null,
+    "content": "Login com biblioteca AuthKit para sessões com senha."
+  },
+  {
+    "date": "2025-01-20",
+    "id": "P01",
+    "entity": "produtos",
+    "kind": "constraint",
+    "previous": null,
+    "content": "Produtos aceitam SKU repetido em filiais diferentes."
+  },
+  {
+    "date": "2025-02-06",
+    "id": "C01",
+    "entity": "clientes",
+    "kind": "constraint",
+    "previous": null,
+    "content": "Cadastro de clientes exige CPF inclusive em vendas de balcão."
+  },
+  {
+    "date": "2025-02-22",
+    "id": "V01",
+    "entity": "vendas",
+    "kind": "constraint",
+    "previous": null,
+    "content": "Vendas permitem cancelamento até sete dias após emissão."
+  },
+  {
+    "date": "2025-03-10",
+    "id": "L02",
+    "entity": "login",
+    "kind": "decision",
+    "previous": "L01",
+    "content": "Login migra de AuthKit para SessionBee na renovação da sessão."
+  },
+  {
+    "date": "2025-04-12",
+    "id": "L03",
+    "entity": "login",
+    "kind": "incident",
+    "previous": null,
+    "content": "Login em duas abas entra em loop durante a renovação simultânea com SessionBee."
+  },
+  {
+    "date": "2025-04-13",
+    "id": "L04",
+    "entity": "login",
+    "kind": "decision",
+    "previous": "L02",
+    "content": "Rollback para AuthKit após loop de renovação de sessão em duas abas."
+  },
+  {
+    "date": "2025-05-04",
+    "id": "P02",
+    "entity": "produtos",
+    "kind": "constraint",
+    "previous": "P01",
+    "content": "Cadastro de produtos exige SKU único por organização, inclusive entre filiais."
+  },
+  {
+    "date": "2025-05-21",
+    "id": "P03",
+    "entity": "produtos",
+    "kind": "incident",
+    "previous": null,
+    "content": "Importação de produtos duplicava SKU com espaços finais."
+  },
+  {
+    "date": "2025-06-02",
+    "id": "P04",
+    "entity": "produtos",
+    "kind": "lesson",
+    "previous": "P03",
+    "content": "Normalização remove espaços no SKU antes da comparação. Corrige duplicação na importação."
+  },
+  {
+    "date": "2025-06-19",
+    "id": "C02",
+    "entity": "clientes",
+    "kind": "constraint",
+    "previous": "C01",
+    "content": "CPF opcional para cliente de balcão e obrigatório para emissão de nota."
+  },
+  {
+    "date": "2025-07-09",
+    "id": "V02",
+    "entity": "vendas",
+    "kind": "constraint",
+    "previous": "V01",
+    "content": "Cancelamento de venda até 48 horas após confirmação, com devolução ao estoque."
+  },
+  {
+    "date": "2025-07-20",
+    "id": "V03",
+    "entity": "vendas",
+    "kind": "incident",
+    "previous": null,
+    "content": "Reenvio de confirmação PIX gerava duplicação de venda."
+  },
+  {
+    "date": "2025-08-03",
+    "id": "V04",
+    "entity": "vendas",
+    "kind": "lesson",
+    "previous": "V03",
+    "content": "Idempotência pelo identificador PIX evita duplicação da venda em reenvios."
+  },
+  {
+    "date": "2025-08-17",
+    "id": "C03",
+    "entity": "clientes",
+    "kind": "incident",
+    "previous": null,
+    "content": "Cadastro aceitava duplicação de CPF quando a máscara usava pontuação."
+  },
+  {
+    "date": "2025-09-07",
+    "id": "C04",
+    "entity": "clientes",
+    "kind": "lesson",
+    "previous": "C03",
+    "content": "CPF normalizado para somente dígitos evita duplicação no cadastro."
+  },
+  {
+    "date": "2025-09-25",
+    "id": "L05",
+    "entity": "login",
+    "kind": "decision",
+    "previous": "L04",
+    "content": "Login retoma SessionBee com mutex de renovação de sessão entre abas."
+  },
+  {
+    "date": "2025-10-05",
+    "id": "N01",
+    "entity": "vendas-exportacao",
+    "kind": "fact",
+    "previous": null,
+    "content": "Renovação de sessão do exportador de vendas usa MintRelay."
+  },
+  {
+    "date": "2025-10-19",
+    "id": "N02",
+    "entity": "produtos-legado",
+    "kind": "fact",
+    "previous": null,
+    "content": "Catálogo legado arquivado usa SKU único por filial e aceita SKU com espaços."
+  },
+  {
+    "date": "2025-11-02",
+    "id": "N03",
+    "entity": "clientes-treinamento",
+    "kind": "fact",
+    "previous": null,
+    "content": "Treinamento de vendas usa CPF opcional para clientes e não emite nota."
+  },
+  {
+    "date": "2025-11-22",
+    "id": "V05",
+    "entity": "vendas",
+    "kind": "constraint",
+    "previous": "V02",
+    "content": "Cancelamento de venda até 24 horas após confirmação. Após esse prazo, abrir devolução."
+  },
+  {
+    "date": "2025-12-03",
+    "id": "N04",
+    "entity": "relatorios",
+    "kind": "fact",
+    "previous": null,
+    "content": "Relatório de duplicação PIX analisa extratos e agrupa por identificador bancário."
+  },
+  {
+    "date": "2025-12-15",
+    "id": "P05",
+    "entity": "produtos",
+    "kind": "decision",
+    "previous": null,
+    "content": "Formulário de cadastro de produtos trocou FormLeaf por ValidaBox para validação de SKU."
+  }
+]

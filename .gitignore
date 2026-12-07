@@ -1,0 +1,44 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.egg-info/
+.runtime/
+
+
+# Local configuration and credentials
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Databases, execution files, and exports
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.dump
+*.log
+*.log.*
+*.pid
+*.zip
+*.tar
+*.tar.gz
+/node_modules/
+/benchmark-db/
+/exports/
+/artifacts/
+/logs/
+/dist/
+/build/
+
+# Private editorial drafts
+/docs/kit-memory-engine*.md
+/docs/publicacao-memory-engine.md
+/docs/drafts/
